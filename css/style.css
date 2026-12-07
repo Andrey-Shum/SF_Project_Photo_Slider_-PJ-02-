@@ -1,0 +1,186 @@
+/* Общие настройки */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background-color: #131313;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+/* Основной контейнер слайдера */
+.slider {
+    max-width: 1440px;
+    min-height: 100vh;
+    margin: 0 auto;
+    padding: 60px 80px;
+}
+
+/* Верхняя навигация */
+.slider__navigation {
+    display: flex;
+    justify-content: flex-end;
+    gap: 60px;
+    margin-bottom: 60px;
+}
+
+.slider__link {
+    color: #ffffff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 1px;
+    transition: color 0.3s;
+}
+
+.slider__link:hover,
+.slider__link.active {
+    color: #e3b873;
+}
+
+/* Основная область */
+.slider__content {
+    display: grid;
+    grid-template-columns: 35% minmax(0, 1fr);
+    align-items: center;
+    gap: 30px;
+}
+
+/* Левая информационная часть */
+.slider__info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.slider__title {
+    margin-bottom: 30px;
+    color: #e3b873;
+    font-size: 40px;
+    line-height: 1.3;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.slider__description {
+    max-width: 400px;
+    margin-bottom: 40px;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #cccccc;
+}
+
+/* Характеристики проекта */
+.slider__details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-bottom: 50px;
+}
+
+.slider__detail {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.slider__detail-title {
+    color: #e3b873;
+    font-size: 16px;
+    text-transform: uppercase;
+}
+
+.slider__detail-value {
+    color: #ffffff;
+    font-size: 14px;
+}
+
+/* Нижняя навигация */
+.slider__controls {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.slider__arrow {
+    border: none;
+    background: none;
+    color: #ffffff;
+    font-size: 30px;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.slider__arrow:hover {
+    color: #e3b873;
+}
+
+.slider__dots {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.slider__dot {
+    width: 10px;
+    height: 10px;
+    border: none;
+    border-radius: 50%;
+    background-color: #777777;
+    cursor: pointer;
+}
+
+.slider__dot.active {
+    background-color: #e3b873;
+}
+
+/* Фотография проекта */
+.slider__image-container {
+    width: 100%;
+    overflow: hidden;
+}
+
+.slider__image {
+    display: block;
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    transition: opacity 0.3s ease;
+}
+
+/* Адаптация для планшетов и телефонов */
+@media (max-width: 768px) {
+    .slider {
+        padding: 30px 20px;
+    }
+
+    .slider__navigation {
+        justify-content: center;
+        gap: 20px;
+        margin-bottom: 35px;
+    }
+
+    .slider__content {
+        grid-template-columns: 1fr;
+    }
+
+    .slider__title {
+        font-size: 32px;
+    }
+
+    .slider__image {
+        height: 300px;
+    }
+}
+
+/* Подсветка элементов при клавиатурной навигации */
+.slider__link:focus-visible,
+.slider__arrow:focus-visible,
+.slider__dot:focus-visible {
+    outline: 2px solid #e3b873;
+    outline-offset: 4px;
+}

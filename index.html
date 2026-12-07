@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Завершенные проекты</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <main class="slider">
+
+        <!-- Верхняя навигация -->
+        <nav class="slider__navigation" aria-label="Выбор квартиры">
+
+            <a href="#slide-1" class="slider__link active" data-slide-to="0">
+                Квартира 01
+            </a>
+
+            <a href="#slide-2" class="slider__link" data-slide-to="1">
+                Квартира 02
+            </a>
+
+            <a href="#slide-3" class="slider__link" data-slide-to="2">
+                Квартира 03
+            </a>
+
+        </nav>
+
+        <!-- Основная область слайдера -->
+        <section class="slider__content" aria-label="Проекты интерьеров">
+
+            <!-- Блок информации -->
+            <div class="slider__info">
+
+                <h1 class="slider__title">
+                    Завершенные <br>проекты
+                </h1>
+
+                <p class="slider__description" id="slide-description">
+                    Современный интерьер с продуманным дизайном,
+                    функциональной мебелью и уютной атмосферой.
+                </p>
+
+                <!-- Характеристики проекта -->
+                <div class="slider__details">
+
+                    <div class="slider__detail">
+                        <span class="slider__detail-title">Город</span>
+                        <span class="slider__detail-value" id="slide-city">
+                            Майкоп
+                        </span>
+                    </div>
+
+                    <div class="slider__detail">
+                        <span class="slider__detail-title">Площадь</span>
+                        <span class="slider__detail-value" id="slide-area">
+                            81 м²
+                        </span>
+                    </div>
+
+                    <div class="slider__detail">
+                        <span class="slider__detail-title">Год</span>
+                        <span class="slider__detail-value" id="slide-year">
+                            2024
+                        </span>
+                    </div>
+
+                </div>
+
+                <!-- Нижняя навигация -->
+                <div class="slider__controls">
+
+                    <button
+                        class="slider__arrow slider__arrow--prev"
+                        id="prev-slide"
+                        type="button"
+                        aria-label="Предыдущая квартира">
+                        ←
+                    </button>
+
+                    <div class="slider__dots">
+
+                        <button
+                            class="slider__dot active"
+                            type="button"
+                            data-slide-to="0"
+                            aria-label="Перейти к квартире 1">
+                        </button>
+
+                        <button
+                            class="slider__dot"
+                            type="button"
+                            data-slide-to="1"
+                            aria-label="Перейти к квартире 2">
+                        </button>
+
+                        <button
+                            class="slider__dot"
+                            type="button"
+                            data-slide-to="2"
+                            aria-label="Перейти к квартире 3">
+                        </button>
+
+                    </div>
+
+                    <button
+                        class="slider__arrow slider__arrow--next"
+                        id="next-slide"
+                        type="button"
+                        aria-label="Следующая квартира">
+                        →
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Фотография проекта -->
+            <div class="slider__image-container">
+
+                <img
+                    src="images/Desktop - 1.jpg"
+                    alt="Интерьер первой квартиры"
+                    class="slider__image"
+                    id="slide-image">
+
+            </div>
+
+        </section>
+
+    </main>
+    <!-- Подключение JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
